@@ -61,7 +61,13 @@ bu model seçildi. İsterseniz arayüzden yüklü başka bir model seçilebilir.
 
 ## Ekran görüntüleri
 
-(eklenecek)
+**Bağlamı koruyan sohbet** (bot, önceki mesajdan adı hatırlıyor):
+
+![Sohbet](screenshots/sohbet.png)
+
+**Rol seçimi** (Çevirmen rolü):
+
+![Çevirmen rolü](screenshots/cevirmen-rolu.png)
 
 ## Bilinen sınırlamalar
 
