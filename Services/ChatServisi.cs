@@ -1,4 +1,4 @@
-using System.Net;
+﻿using System.Net;
 using System.Text;
 using System.Text.Json;
 using Chatbot.Models;
@@ -18,7 +18,7 @@ public class SohbetHatasi : Exception
 public sealed class ChatServisi : IDisposable
 {
     public const string VarsayilanAdres = "http://localhost:11434/";
-    public const string VarsayilanModel = "llama3.2";
+    public const string VarsayilanModel = "gemma3:4b";
     public const int BaglamMesajSiniri = 40; // modele en fazla son 40 mesaj gönderilir
 
     private readonly HttpClient _istemci;
